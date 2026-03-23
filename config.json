@@ -1,0 +1,24 @@
+{
+  "operationMode": "sell",
+  "tokenAddress": "0x7ABa65aCD1BAa0fA61001bd75D3572D658d522DB",
+  "tradingConfig": {
+    "buyAmount": "1%",
+    "sellAmount": "10",
+    "useRandomAmount": false,
+    "minAmount": "0.01",
+    "maxAmount": "0.1",
+    "sellEntireBalance": false,
+    "walletPercentage": 100,
+    "monPerToken": 0.1,
+    "restrictTokenAmount": true
+  },
+  "timingConfig": {
+    "delayBetweenWallets": 500,
+    "delayBetweenOperations": 10000,
+    "randomizeDelay": true,
+    "minDelay": 5000,
+    "maxDelay": 20000,
+    "walletBatchSize": 5
+  },
+  "autoStart": true
+}
